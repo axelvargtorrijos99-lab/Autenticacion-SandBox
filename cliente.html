@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width">
+ <title>Solo Clientes - ABC</title>
+ <link rel="stylesheet" href="css/estilos.css">
+ <script src="dompurify/purify.min.js"></script>
+ <script type="module" src="libclienteweb/manejaErrores.js"></script>
+ <script type="module" src="js/custom/mi-nav.js"></script>
+</head>
+
+<body>
+ <mi-nav></mi-nav>
+
+ <main id="main" hidden>
+  <h1>Módulo de Contactos (ABC)</h1>
+
+  <form id="formulario">
+   <p>
+    <label>
+     Nombre
+     <input name="nombre" required>
+    </label>
+   </p>
+   <p>
+    <label>
+     Descripción
+     <input name="descripcion" required>
+    </label>
+   </p>
+   <p>
+    <label>
+     E-mail
+     <input type="email" name="email" required>
+    </label>
+   </p>
+   <p>
+    <button type="submit">Agregar Contacto</button>
+   </p>
+  </form>
+
+  <hr>
+
+  <h2>Mis Contactos</h2>
+  <ul id="lista">
+   <li><progress max="100">Cargando...</progress></li>
+  </ul>
+
+ </main>
+
+ <script type="module" src="js/cliente.js"></script>
+</body>
+</html>

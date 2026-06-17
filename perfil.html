@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width">
+
+ <title>Perfil</title>
+
+ <link rel="stylesheet" href="css/estilos.css">
+ <script src="dompurify/purify.min.js"></script>
+ <script type="module" src="libclienteweb/manejaErrores.js"></script>
+ <script type="module" src="js/custom/mi-nav.js"></script>
+
+
+</head>
+
+<body>
+
+ <mi-nav></mi-nav>
+
+ <h1>Perfil</h1>
+
+ <p>
+  <output id="outputSan">
+   <progress max="100">Cargando&hellip;</progress>
+  </output>
+ </p>
+
+ <p>
+  <output id="outputRoles"></output>
+ </p>
+
+ <p>
+
+  <a id="login" hidden href="login.html">Iniciar sesión</a>
+
+  <button id="botonLogout" type="button" hidden>
+   Terminar sesión
+  </button>
+
+ </p>
+
+ <script type="module" src="js/perfil.js"></script>
+
+</body>
+
+</html>
